@@ -1,0 +1,10 @@
+### Week of September 4th:
+Held our first meeting on Friday. We confirmed our main method of communication and decided on the new name _Cupboard_ instead of _Pantry Tracker_.
+
+Assigned the following roles:
+- **Team Captain:** Kyle Carhart
+- **Editor:** William Wells
+- **Tester:** Zak Slater
+- **Repo-Master:** Bradley Mcclain
+
+Meeting times are **Tuesday @ 7PM**. Also completed _Milestone 1._
