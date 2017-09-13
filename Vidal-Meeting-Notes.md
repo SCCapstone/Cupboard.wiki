@@ -1,3 +1,20 @@
+### Sep 13, 2017
+
+- Zakery Slater [@ZakSlater](http://github.com/ZakSlater)
+
+Cupboard: keep track of what is in pantry, use barcode scanner.
+
+Look into [firebase](https://firebase.google.com/)
+
+Will need API to convert UPC number to item.
+
+Todo for next meeting:
+
+- Choose a platform [ionic](https://ionicframework.com/), [react native](https://facebook.github.io/react-native/)
+- rough designs: will discuss
+
+
+
 ### Members
 
 - Bradley McClain [@BradleyMcClain](http://github.com/BradleyMcClain)
