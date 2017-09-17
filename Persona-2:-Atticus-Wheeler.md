@@ -1,4 +1,4 @@
-![](http://i.cdn.turner.com/trutv/thesmokinggun.com/graphics/art4/0723102alf1.jpg) 
+<img src="http://www.attilahildmann.com/img/art_large/100_1.jpg" width="500">
 
 27 year old Atticus Wheeler has worked at a local electronics store since he graduated high school. After seeing a documentary on animal cruelty, Atticus has decided to go vegan. There's only one problem, he has no idea what vegan recipes to make. Word around the electronics shop was that there was a useful new app that could solve his problem.
 
