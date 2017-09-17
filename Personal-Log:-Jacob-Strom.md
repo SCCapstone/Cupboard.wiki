@@ -1,3 +1,7 @@
+September 17th:
+
+Met with instructor Wednesday. Created persona 3.
+
 September 10th:
 
 Started personal logs. Had first meeting. Assigned roles and decided meeting times.
