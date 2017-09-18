@@ -1,5 +1,7 @@
 ### Week of September 11th:
-Met with Prof. Vidal and discussed platform options for the app.
+* Met with Prof. Vidal and discussed platform options for the app. 
+* Completed project description for milestone 4. 
+* Did some research on potential platforms/frameworks.
 
 ### Week of September 4th:
 Held our first meeting on Friday. We confirmed our main method of communication and decided on the new name _Cupboard_ instead of _Pantry Tracker_.
