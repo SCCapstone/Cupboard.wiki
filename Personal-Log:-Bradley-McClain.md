@@ -1,3 +1,6 @@
+Week of September 18th:
+Had group meeting over discord. We decided what screens we should have a talked about what objectives were feasible. We made a flow-chart for which screens should be linked. Also drew rough designs.
+
 Week of September 11th:
 Meeting with prof. Vidal, created persona.
 
