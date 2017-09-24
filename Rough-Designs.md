@@ -7,3 +7,4 @@
 ![William Wells Cupboard Design](https://user-images.githubusercontent.com/14840166/30785889-875f9676-a13b-11e7-86a7-60a36da7cf03.png)
 
 ![Bradley McClain Designs](https://user-images.githubusercontent.com/17417399/30786158-c7c61c2c-a13f-11e7-8bf4-26e2dc5ccaa2.jpg)
+(Side note: Couldn't get this picture rotated the right way without resizing it to being tiny)
