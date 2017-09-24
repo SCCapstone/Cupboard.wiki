@@ -8,3 +8,7 @@
 
 ![Bradley McClain Designs](https://user-images.githubusercontent.com/17417399/30786158-c7c61c2c-a13f-11e7-8bf4-26e2dc5ccaa2.jpg)
 (Side note: Couldn't get this picture rotated the right way without resizing it to being tiny)
+
+![Jacob Strom My Cupboard Design](https://user-images.githubusercontent.com/23459144/30786695-350b01f0-a148-11e7-85ef-9a66d6c3ba67.jpg)
+
+![Jacob Strom Recipies Design](https://user-images.githubusercontent.com/23459144/30786696-3512d09c-a148-11e7-8df2-1b9c5a790b9d.jpg)
