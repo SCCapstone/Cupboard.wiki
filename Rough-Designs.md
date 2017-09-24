@@ -12,3 +12,5 @@
 ![Jacob Strom My Cupboard Design](https://user-images.githubusercontent.com/23459144/30786695-350b01f0-a148-11e7-85ef-9a66d6c3ba67.jpg)
 
 ![Jacob Strom Recipies Design](https://user-images.githubusercontent.com/23459144/30786696-3512d09c-a148-11e7-8df2-1b9c5a790b9d.jpg)
+
+![Zakery Slater Designs](https://user-images.githubusercontent.com/31484667/30787744-cde9cc66-a15d-11e7-85f3-d2153b5a99fd.jpg)
