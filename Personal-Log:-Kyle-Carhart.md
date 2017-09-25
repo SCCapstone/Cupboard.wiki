@@ -1,3 +1,7 @@
+### Week of September 18th:
+* Did more research on potential platforms/frameworks.
+* Completed rough designs for milestone 5.
+
 ### Week of September 11th:
 * Met with Prof. Vidal and discussed platform options for the app. 
 * Completed project description for milestone 4. 
