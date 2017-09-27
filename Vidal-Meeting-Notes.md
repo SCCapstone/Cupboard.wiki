@@ -1,3 +1,13 @@
+### Sep 27, 2017
+
+Will be using react native. Will be targeting Android. 
+
+Rough designs look good.
+
+Remember to continue:
+- Learning react native.
+
+
 ### Sep 13, 2017
 
 - Zakery Slater [@ZakSlater](http://github.com/ZakSlater)
