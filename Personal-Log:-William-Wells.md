@@ -1,3 +1,7 @@
+### September 27th 2017
+
+Had meeting with group, we chose the platform (react native/android), color scheme, and what we'll use for detailed design (balsamiq). Had meeting with instructor, talked about detailed design and told him results of our group meeting.
+
 ### September 19th 2017
 
 Had meeting with group about rough designs and possible frameworks we might use. Assigned roles for the milestone.
