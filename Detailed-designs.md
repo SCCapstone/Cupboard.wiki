@@ -8,6 +8,14 @@ https://coolors.co/99621e-d38b5d-413133-f3ffb6-739e82
 
 ![](https://user-images.githubusercontent.com/14840166/31062875-ee5b4396-a6fb-11e7-8107-02dd32f83e6c.png)
 
-### Flow chart of screens:
+### Main Menu Screen:
+
+![](https://user-images.githubusercontent.com/14840166/31062923-5dbe7550-a6fc-11e7-8574-b923f944fa36.png)
+
+### My Cupboard Screen:
+
+![](https://user-images.githubusercontent.com/14840166/31062944-96b5d812-a6fc-11e7-8fdf-09baf45df71d.png)
+
+### Flow Chart of Screens:
 
 https://docs.google.com/drawings/d/1s9b0KqF97oxCP1T8X2t8ABDH_IGQQkFDSduv8Px9p8U/edit
