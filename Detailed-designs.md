@@ -16,9 +16,13 @@ https://coolors.co/99621e-d38b5d-413133-f3ffb6-739e82
 
 ![](https://user-images.githubusercontent.com/14840166/31062944-96b5d812-a6fc-11e7-8fdf-09baf45df71d.png)
 
-## Recipes:
+## Recipes Screen:
 
 ![](https://user-images.githubusercontent.com/14840166/31062970-e24e8350-a6fc-11e7-816e-9c4eeb87997b.png)
+
+## Manual Entry Screen:
+
+![](https://user-images.githubusercontent.com/14840166/31063011-56464d92-a6fd-11e7-8efd-740ca90c0fb2.png)
 
 ## Flow Chart of Screens:
 
