@@ -1,3 +1,11 @@
+October 1:
+
+Did detailed design for cupboard screen.
+
+September 23rd:
+
+Did rough design for cupboard and recipie pages. 
+
 September 17th:
 
 Met with instructor Wednesday. Created persona 3.
