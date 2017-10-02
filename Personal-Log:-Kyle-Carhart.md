@@ -1,3 +1,6 @@
+### Week of September 25th:
+* Completed detailed designs for milestone 6.
+
 ### Week of September 18th:
 * Did more research on potential platforms/frameworks.
 * Completed rough designs for milestone 5.
