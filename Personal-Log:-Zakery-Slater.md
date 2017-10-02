@@ -1,4 +1,4 @@
-** October 1st, 2017**
+**October 1st, 2017**
 
 Had group meeting, chose platform(React Native/Android) and color scheme for our app. Discussed rough designs with professor. Worked on detailed designs.
 
