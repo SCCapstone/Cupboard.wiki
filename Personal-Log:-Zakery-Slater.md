@@ -1,7 +1,14 @@
+** October 1st, 2017**
+
+Had group meeting, chose platform(React Native/Android) and color scheme for our app. Discussed rough designs with professor. Worked on detailed designs.
+
+**September 23rd, 2017**
+
+Completed rough designs for milestone 5, researched potential frameworks and chose a wireframe tool(balsamiq) to use for our detailed designs.
+
 **September 17th, 2017**
 
-Looked over Vidal meeting notes, created persona 4
-
+Looked over Vidal meeting notes, created persona 4.
 
 **September 10th, 2017**
 
