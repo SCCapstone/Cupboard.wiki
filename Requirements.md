@@ -10,6 +10,8 @@
 
 **-Add proof-of-concept issues to github**
 
+***
+
 .User can register and login
 
 .User can use "forgot password" option to send an email for password reset
