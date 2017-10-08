@@ -1,9 +1,13 @@
 **(I'm going to only put a dot in front of each requirement, because it's hard to know the order of importance until we actually have all the requirements written down. Last person to add requirements should delete this and add numbers in front of each dot -Brad)**
 
 **Still need to:**
+
 **-Add numbering/subnumbering**
+
 **-Put requirements in numerical ordering based on order of importance to app**
+
 **-Decided which of these requirements should be used for proof-of-concept**
+
 **-Add proof-of-concept issues to github**
 
 .User can register and login
