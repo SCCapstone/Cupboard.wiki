@@ -1,4 +1,5 @@
 (I'm going to only put a dot in front of each requirement, because it's hard to know the order of importance until we actually have all the requirements written down. Last person to add requirements should delete this and add numbers in front of each dot -Brad)
+
 .User can register and login
 .User can use "forgot password" option to send an email for password reset
 .Can get barcode scanner to open
