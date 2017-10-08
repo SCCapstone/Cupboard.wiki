@@ -1,3 +1,7 @@
+Came up with some requirements for login, main menu, and my cupboard screens [here](https://docs.google.com/document/d/1yUQlpLk-6aOeZIGIevni71v98F3trYK4gzbU9mgC9Ws/edit)
+
+
+
 **(I'm going to only put a dot in front of each requirement, because it's hard to know the order of importance until we actually have all the requirements written down. Last person to add requirements should delete this and add numbers in front of each dot -Brad)**
 
 **Still need to:**
