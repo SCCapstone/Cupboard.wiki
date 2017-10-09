@@ -1,41 +1,34 @@
-Came up with some requirements for login, main menu, and my cupboard screens [here](https://docs.google.com/document/d/1yUQlpLk-6aOeZIGIevni71v98F3trYK4gzbU9mgC9Ws/edit)
-
-
-
-**(I'm going to only put a dot in front of each requirement, because it's hard to know the order of importance until we actually have all the requirements written down. Last person to add requirements should delete this and add numbers in front of each dot -Brad)**
-
-**Still need to:**
-
-**-Add numbering/subnumbering**
-
-**-Put requirements in numerical ordering based on order of importance to app**
-
-**-Decided which of these requirements should be used for proof-of-concept**
-
-**-Add proof-of-concept issues to github**
-
-***
-
-.User can register and login
-
-.User can use "forgot password" option to send an email for password reset
-
-.Can get barcode scanner to open
-
-.Can get barcode scannner to send useful data
-
-.Can get barcode scanner's data translated into an actual food item
-
-.Sending notifications works for expiration dates
-
-.User can manually add new foods
-
-."My cupboard" screen can be searched, filtered, sorted, ect..
-
-.Recipes are easily searchable
-
-.New recipes can be made
-
-.Shopping list items can be added to "My cupboard" after bought (Scan each item after you've brought in your groceries)
-
-.User's data can be synced with servers and user can login on another phone seamlessly
+1. User can login ([Login Screen](https://user-images.githubusercontent.com/14840166/31062875-ee5b4396-a6fb-11e7-8107-02dd32f83e6c.png)):  
+  1.1 User can create login (credentials stored in Firebase)  
+  1.2 User can request forgotten login credentials to be sent to a registered email  
+2. User can access main menu upon login ([Main Menu](https://user-images.githubusercontent.com/14840166/31062923-5dbe7550-a6fc-11e7-8574-b923f944fa36.png)):  
+  2.1 User can navigate to My Cupboard, Recipes, and Shopping List Screens from the Main Menu Screen  
+  2.2 User can logout from Main Menu Screen  
+3. CRUD functionality for My Cupboard ([My Cupboard Screen](https://user-images.githubusercontent.com/14840166/31062944-96b5d812-a6fc-11e7-8fdf-09baf45df71d.png)):  
+  3.1 Items in My Cupboard stored in Firebase  
+  3.2 Items in My Cupboard displayed in a list view  
+  &nbsp;&nbsp;&nbsp;&nbsp;3.2.1 User can change sort-by by tapping ellipses at the top  
+  3.3 Search box at the top of the list  
+  3.4 Create more items in My Cupboard with link to Manual Entry Screen  
+  3.5 Delete an item already in My Cupboard by swiping left and pressing “delete”  
+  3.6 Tapping on an item will show more information, as well as reveal button to add the item to a shopping list or edit the item  
+  3.7 Editing an item takes the user to Manual Entry Screen with the item’s previous information already filled in  
+  3.8 Adding an item to a shopping list from My Cupboard only notifies user that the item has been added, does not take to shopping list screen  
+4. User can enter items manually ([Manual Entry Screen](https://user-images.githubusercontent.com/14840166/31063011-56464d92-a6fd-11e7-8efd-740ca90c0fb2.png)):  
+  4.1 Enter name of item using keyboard  
+  4.2 Enter expiration date using keyboard or selecting date on calendar  
+  4.3 Mark item as favorite with check box  
+  4.4 Add item to one or many categories for filtering and sorting items in “My Cupboard”  
+  4.5 Can deselect a category  
+  4.6 Cancel entry and return to “My Cupboard” by pressing return arrow or by pressing “Cancel” button  
+  4.7 Confirm entry by pressing “Add” button  
+  4.8 Go to Barcode Scanner  
+5. User can manage shopping lists ([Shopping Lists Screen](https://user-images.githubusercontent.com/14840166/31063049-b20f0e66-a6fd-11e7-85e3-50c3d5611dac.png)):  
+  5.1 CRUD for lists  
+    &nbsp;&nbsp;&nbsp;&nbsp;5.1.1 Swipe (or long press) to delete list  
+  5.2 CRUD for list items  
+6. User can search and manage recipes ([Recipes Screen](https://user-images.githubusercontent.com/14840166/31062970-e24e8350-a6fc-11e7-816e-9c4eeb87997b.png)):  
+  6.1 CRUD for recipe list  
+  6.2 User can search for recipes gathered from API.
+  6.3 User can add recipes to favorites  
+  6.4 User can manually add and edit recipes.
