@@ -1,3 +1,6 @@
+### Week of October 2nd:
+* Worked on requirements wiki page for milestone 7.
+
 ### Week of September 25th:
 * Completed detailed designs for milestone 6.
 
