@@ -30,5 +30,6 @@
 6. User can search and manage recipes ([Recipes Screen](https://user-images.githubusercontent.com/14840166/31062970-e24e8350-a6fc-11e7-816e-9c4eeb87997b.png)):  
   6.1 CRUD for recipe list  
   6.2 User can search for recipes gathered from API.
+
   6.3 User can add recipes to favorites  
   6.4 User can manually add and edit recipes.
