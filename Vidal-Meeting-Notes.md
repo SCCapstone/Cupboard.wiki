@@ -1,3 +1,14 @@
+### Oct 11, 2017
+
+Did not attend:
+- Bradley McClain [@BradleyMcClain](http://github.com/BradleyMcClain)
+- Jacob Strom [@Jmstrom](http://github.com/Jmstrom)
+
+Add a NavigationDrawer
+
+For next meeting:
+- Requirements
+
 ### Sep 27, 2017
 
 Will be using react native. Will be targeting Android. 
