@@ -6,6 +6,8 @@ Did not attend:
 
 Add a NavigationDrawer
 
+Initial Requirements document looks good, but there are still a few features missing (which are already in the Detailed Design): User can create categories, Items are just Strings that the user types in...
+
 For next meeting:
 - Requirements
 
