@@ -1,3 +1,7 @@
+October 8:
+
+Began working with React Native.
+
 October 1:
 
 Did detailed design for cupboard screen.
