@@ -1,3 +1,7 @@
+### Week of October 9th:
+* Did the finishing touches for the requirements wiki page for milestone 7.
+* Created an example calculator application for milestone 3.
+
 ### Week of October 2nd:
 * Worked on requirements wiki page for milestone 7.
 
