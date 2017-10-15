@@ -30,7 +30,3 @@ The Recipes screen allows you to search and favorite different recipes. With the
 ## Shopping List Screen:
 The shopping list screen keeps track of what foods you would like to buy upon your next visit to the grocery store. You may have more than one shopping list at a time to further categorize your foods. Inside your shopping lists, you can have sub-lists. These sub-lists act as bigger goals for any smaller ingredients that contribute to a bigger picture.
 ![](https://user-images.githubusercontent.com/14840166/31063049-b20f0e66-a6fd-11e7-85e3-50c3d5611dac.png)
-
-***
-
-**Flow Chart of Screens:** https://docs.google.com/drawings/d/1s9b0KqF97oxCP1T8X2t8ABDH_IGQQkFDSduv8Px9p8U/edit
