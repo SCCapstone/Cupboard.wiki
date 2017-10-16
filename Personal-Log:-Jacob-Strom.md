@@ -1,3 +1,7 @@
+October 15:
+
+Continued work on "Hello World" app.
+
 October 8:
 
 Began working with React Native.
