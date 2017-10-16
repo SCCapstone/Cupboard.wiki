@@ -1,3 +1,7 @@
+### October 15th 2017
+
+Discussed Requirements milestone with instructor, group split requirements. Worked on Research milestone, [here](https://github.com/SCCapstone/m3-WillWells) is personal repo with the app, a kind of to-do list.
+
 ### September 27th 2017
 
 Had meeting with group, we chose the platform (react native/android), color scheme, and what we'll use for detailed design (balsamiq). Had meeting with instructor, talked about detailed design and told him results of our group meeting.
