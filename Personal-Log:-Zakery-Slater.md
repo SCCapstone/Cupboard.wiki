@@ -1,3 +1,11 @@
+**October 15th, 2017**
+
+Finished Requirements, met with professor and discussed detailed designs and requirements document. Worked on Research Milestone. 
+
+**October 8th, 2017**
+
+Worked on Requirements Milestone and discussed detailed designs with group.
+
 **October 1st, 2017**
 
 Had group meeting, chose platform(React Native/Android) and color scheme for our app. Discussed rough designs with professor. Worked on detailed designs.
