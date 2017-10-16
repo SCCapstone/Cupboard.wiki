@@ -1,6 +1,6 @@
 **October 15th, 2017**
 
-Finished Requirements, met with professor and discussed detailed designs and requirements document. Worked on Research Milestone. 
+Finished Requirements, met with professor and discussed detailed designs and requirements document. Finalized Requirements document. Worked on Research Milestone. 
 
 **October 8th, 2017**
 
