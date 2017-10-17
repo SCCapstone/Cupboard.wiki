@@ -1,3 +1,13 @@
+### Oct 17, 2017
+
+Proof of Concept Issues:
+
+- [#17 Proof of Concept Feature: Shopping Lists](../issues?q=17)
+- [#16 Proof of Concept Feature: Manual Entry](../issues?q=16)
+- [#15 Proof of Concept Feature: My Cupboard](../issues?q=15)
+- [#14 Proof of Concept Feature: Main Menu](../issues?q=14)
+- [#13 Proof of Concept Feature: User Login](../issues?q=13)
+
 ### Oct 11, 2017
 
 Did not attend:
