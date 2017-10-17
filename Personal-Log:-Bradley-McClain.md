@@ -1,3 +1,12 @@
+Week of October 9th:
+Finished my app on repl.it and added it to my private Github.
+
+Week of October 2nd:
+Started requirements milestone, but only briefly. I added my ideas to a Google doc that the group was using. Also got my first app working with repl.it and Expo.
+
+Week of September 25th:
+Worked on detailed design using Balsamiq. Specifically, I created the manual entry screen.
+
 Week of September 18th:
 Had group meeting over discord. We decided what screens we should have a talked about what objectives were feasible. We made a flow-chart for which screens should be linked. Also drew rough designs.
 
