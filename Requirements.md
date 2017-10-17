@@ -20,10 +20,10 @@ Any list items marked with an **(N)** are new ideas that are not represented in 
   3.7 Editing an item takes the user to Manual Entry Screen with the item’s previous information already filled in  
   3.8 Adding an item to a shopping list from My Cupboard only notifies user that the item has been added, does not take to shopping list screen  
 4. User can enter items manually ([Manual Entry Screen](https://user-images.githubusercontent.com/14840166/31063011-56464d92-a6fd-11e7-8efd-740ca90c0fb2.png)):  
-  4.1 Enter name of item (food/ingredient) using keyboard.  
+  4.1 Enter name of item (food/ingredient) using keyboard. (Items are just Strings that the user types in)  
   4.2 Enter expiration date using keyboard or selecting date on calendar.  
   4.3 Mark item as favorite with check box.  
-  4.4 Add item to one or many categories for filtering and sorting items in “My Cupboard". These categories act as tabs for easy searching.  
+  4.4 Add item to one or many categories for filtering and sorting items in “My Cupboard". These categories act as tags for easy searching (User can create categories).  
   4.5 Can remove a category (tag) from the item.  
   4.6 Cancel entry and return to “My Cupboard” by pressing return arrow or by pressing “Cancel” button  
   4.7 Confirm entry by pressing “Save” button (changed from "add").**(N)**  
