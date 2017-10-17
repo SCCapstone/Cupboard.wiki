@@ -23,8 +23,8 @@ Any list items marked with an **(N)** are new ideas that are not represented in 
   4.1 Enter name of item (food/ingredient) using keyboard.  
   4.2 Enter expiration date using keyboard or selecting date on calendar.  
   4.3 Mark item as favorite with check box.  
-  4.4 Add item to one or many categories for filtering and sorting items in “My Cupboard". These categories act as tabs for easy searching. 
-  4.5 Can remove a category (tag) from the item.   
+  4.4 Add item to one or many categories for filtering and sorting items in “My Cupboard". These categories act as tabs for easy searching.  
+  4.5 Can remove a category (tag) from the item.  
   4.6 Cancel entry and return to “My Cupboard” by pressing return arrow or by pressing “Cancel” button  
   4.7 Confirm entry by pressing “Save” button (changed from "add").**(N)**  
   4.8 Button to go to Barcode Scanner screen.  
