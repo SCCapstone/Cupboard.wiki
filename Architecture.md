@@ -21,3 +21,15 @@
 **MainMenuView**: This view will be visible upon logging in. This is how the user will navigate to and from each individual section of the app. It will have three Buttons and a Text component with onPress for logging out.
 
 **HeaderLarge**: Will most likely be the same as used in the LoginView. Otherwise, we'll give it a new name (something like HeaderMainMenu). Will only be a text component with "Cupboard".
+
+# My Cupboard Views
+
+![](https://user-images.githubusercontent.com/14840166/31866164-30787ebc-b749-11e7-88bf-090e1eb552a8.png)
+
+**HeaderMyCupboard**: The top of the My Cupboard screen. Includes a Button component for logging out and Text component that reads "My Cupboard", as well as two components we'll have to create, something like ClickableIcon, so we can change the sort or add to the Cupboard by clicking these icons.
+
+**SearchCupboardView**: Just a view of the search box for the screen. Will be a TextInput that will change the list displayed below it depending on user input.
+
+**MyCupboardView**: Displays the user's Food[] in their FoodManager variable. Will use a SectionList for displaying data and a Picker for changing quantity of a Food in the list.
+
+**AdditionalInfoView**: Shown when user taps a Food in the MyCupboardView. Uses Text component to show data about Food and Button Components for adding the Food to a shopping list or editing the food.
