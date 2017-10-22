@@ -1,4 +1,4 @@
-# Login View
+# Login Views
 
 ![](https://user-images.githubusercontent.com/14840166/31864907-bae79c06-b733-11e7-9c21-0078ac7406ca.png)
 
