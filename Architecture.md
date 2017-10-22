@@ -33,3 +33,11 @@
 **MyCupboardView**: Displays the user's Food[] in their FoodManager variable. Will use a SectionList for displaying data and a Picker for changing quantity of a Food in the list.
 
 **AdditionalInfoView**: Shown when user taps a Food in the MyCupboardView. Uses Text component to show data about Food and Button Components for adding the Food to a shopping list or editing the food.
+
+# Manual Entry Views
+
+![](https://user-images.githubusercontent.com/14840166/31866824-4af39a56-b753-11e7-9fab-3d0023c900d1.png)
+
+**HeaderManualEntry**: Top of Manual entry screen. Has a Button for logging out, Text that reads "Add a food", and a ClickableIcon for opening the camera for barcode scanning.
+
+**ManualEntryView**: View for user to enter in data for a new Food. Includes TextInputs, Picker for calendar to select expiration date, Checkbox for marking favorite, Buttons for canceling and confirming, and a custom component for the functionality described in the detailed design for the categories, called CategoryInput.
