@@ -13,3 +13,11 @@
 **HeaderLarge**: Seen at the top of the main login screen. It will just be a Text component with the name of the app "Cupboard" in large text.
 
 **HeaderSmall**: Seen at the top of the other views about login. Same as HeaderLarge, but a bit smaller. Actual font size details will come later.
+
+# Main Menu Views
+
+![](https://user-images.githubusercontent.com/14840166/31865740-aea58a30-b741-11e7-86d7-46d51bba81ac.png)
+
+**MainMenuView**: This view will be visible upon logging in. This is how the user will navigate to and from each individual section of the app. It will have three Buttons and a Text component with onPress for logging out.
+
+**HeaderLarge**: Will most likely be the same as used in the LoginView. Otherwise, we'll give it a new name (something like HeaderMainMenu). Will only be a text component with "Cupboard".
