@@ -1,0 +1,15 @@
+# Login View
+
+![](https://user-images.githubusercontent.com/14840166/31864907-bae79c06-b733-11e7-9c21-0078ac7406ca.png)
+
+LoginView: This view will be the first view the user sees when opening the app, and will be used to login. It will have two TextInputs, a CheckBox, a Button, and two Text components that will link to different Views onPress. 
+
+PasswordRecoveryView: This view will be displayed when the user clicks "Forgot login information" in the LoginView. This will be how the user enters in an email to get an email with login credentials. It will have a Text, TextInput, and Button Component.
+
+PasswordRecoveryConfirmedView: This view will be displayed after a valid email is entered into the PasswordRecoveryView, and the Confirm button is pushed. It will have a Text and Button component.
+
+AccountCreationView: This view will be displayed when the user clicks "Create account" in the LoginView. This is where users will be able to create their accounts with input from multiple TextInput components and two Button components.
+
+HeaderLarge: Seen at the top of the main login screen. It will just be a Text component with the name of the app "Cupboard" in large text.
+
+HeaderSmall: Seen at the top of the other views about login. Same as HeaderLarge, but a bit smaller. Actual font size details will come later.
