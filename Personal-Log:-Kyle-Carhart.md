@@ -1,3 +1,8 @@
+### Week of October 16th:
+* Did the UML class diagram with brad.
+* Did the schema with brad.
+* Wrote the schema and UML class diagram explanations.
+
 ### Week of October 9th:
 * Did the finishing touches for the requirements wiki page for milestone 7.
 * Created an example calculator application for milestone 3.
