@@ -112,3 +112,11 @@ The most common queries that will need to be made are:
 **HeaderManualEntry**: Top of Manual entry screen. Has a Button for logging out, Text that reads "Add a food", and a ClickableIcon for opening the camera for barcode scanning.
 
 **ManualEntryView**: View for user to enter in data for a new Food. Includes TextInputs, Picker for calendar to select expiration date, Checkbox for marking favorite, Buttons for canceling and confirming, and a custom component for the functionality described in the detailed design for the categories, called CategoryInput.
+
+## Shopping List Views
+
+![](https://user-images.githubusercontent.com/31484667/31868129-953fcbce-b768-11e7-92d3-fc928311b005.png)
+
+**MyListsView**: View for user to create and delete shopping lists. Displays a list with user-created titles for each shopping list and includes "add new list" button to create a new list and swipe to delete functionality for removing lists which are no longer needed.
+
+**ListView**: Shown when user taps on an item in the list.  Includes "add new item" button to add a new food item.  Here the user can create multiple lists/nested lists for the food items they need using text input. Button for deleting list which includes alert to confirm action. Each element in the list contains a checkbox which can be checked or unchecked to represent items that are needed an unneeded. 
