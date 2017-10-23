@@ -1,3 +1,7 @@
+**October 22nd, 2017**
+
+Worked on improving note/list class. Watched Architecture videos, discussed our plan for app architecture in group meeting, and completed architecture milestone.
+
 **October 15th, 2017**
 
 Finished Requirements, met with professor and discussed detailed designs and requirements document. Finalized Requirements document. Worked on Research Milestone. https://github.com/SCCapstone/m3-ZakSlater
