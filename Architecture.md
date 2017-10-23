@@ -123,7 +123,7 @@ The most common queries that will need to be made are:
 
 ## Recipes Views
 
-![recipespage](https://user-images.githubusercontent.com/31484667/31868344-6338b8e0-b76b-11e7-96cc-66f4398488ff.png)
+![recipespage](https://user-images.githubusercontent.com/31484667/31868521-dd3c58fc-b76d-11e7-9a39-c8e68e62fab8.png)
 
 **SearchRecipeView**: Displays results of text search which includes a list of recipes. Functionality to expand recipe when tapped, displaying ingredients, rating, and additional recipe information. Button to quick add recipe to recipes list.
 
