@@ -1,3 +1,7 @@
+October 22:
+
+Finished React-Native Tic-Tac-Toe.
+
 October 15:
 
 Continued work on "Hello World" app.
