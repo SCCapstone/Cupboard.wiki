@@ -1,4 +1,74 @@
-# Login Views
+# UML Diagram
+# Database Schema
+
+The database that we chose is [Firebase](https://firebase.google.com/) by Google. Firebase uses NoSQL which focuses primarily on producing queries fast, rather than having the data be relational. 
+
+Here is an example schema for our application. Any key that is followed by "_ID" is a uniquely generated ID created by the Firebase API using the `push()` function. _There may not be a reason to have unique ID's for individual foods, lists and others (not including users), so we may drop the ID's for the names of the food/list/etc... instead._
+``` json
+{
+  "users": {
+    "user_ID": {
+      "username": "kcarhat",
+      "password": "hunterTwo",
+      "email": "kcarhart@email.sc.edu"
+    }
+  },
+  "foods": {
+    "user_ID": {
+      "food_ID": {
+        "name": "apple",
+        "quantity": 2,
+        "percent": "",
+        "expiration": "2017-08-09",
+        "tags": ["fruit", "red"],
+        "favorite": true,
+        "location": "pantry"
+      }
+    }
+  },
+  "lists": {
+    "user_ID": {
+      "list_ID": {
+        "name": "dinner",
+        "sublists": {
+          "sublist_ID" : {
+            "name": "Toast",
+            "complete": false,
+            "children": {
+              "child_ID": {
+                "name": "bread",
+                "checked": true
+              },
+              "child_ID2": {
+                "name": "butter",
+                "checked": false
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "recipes": {
+    "user_ID": {
+      "recipe_ID": {
+        "name": "PB&J",
+        "ingredients": ["2 slices of bread", "Peanut Butter"],
+        "instructions": "Place peanut butter on bread. Place one slice on top of the other. Enjoy."
+      }
+    }
+  }
+}
+```
+
+The most common queries that will need to be made are:
+* To the "Users" node to for logging in.
+* To the "Foods" node to read/write a user's stored foods.
+* To the "Lists" node to read/write a user's shopping lists.
+* To the "Recipes" node to read/write a user's shopping lists.
+
+# View Model
+## Login Views
 
 ![](https://user-images.githubusercontent.com/14840166/31864907-bae79c06-b733-11e7-9c21-0078ac7406ca.png)
 
@@ -14,7 +84,7 @@
 
 **HeaderSmall**: Seen at the top of the other views about login. Same as HeaderLarge, but a bit smaller. Actual font size details will come later.
 
-# Main Menu Views
+## Main Menu Views
 
 ![](https://user-images.githubusercontent.com/14840166/31865740-aea58a30-b741-11e7-86d7-46d51bba81ac.png)
 
@@ -22,7 +92,7 @@
 
 **HeaderLarge**: Will most likely be the same as used in the LoginView. Otherwise, we'll give it a new name (something like HeaderMainMenu). Will only be a text component with "Cupboard".
 
-# My Cupboard Views
+## My Cupboard Views
 
 ![](https://user-images.githubusercontent.com/14840166/31866164-30787ebc-b749-11e7-88bf-090e1eb552a8.png)
 
@@ -34,7 +104,7 @@
 
 **AdditionalInfoView**: Shown when user taps a Food in the MyCupboardView. Uses Text component to show data about Food and Button Components for adding the Food to a shopping list or editing the food.
 
-# Manual Entry Views
+## Manual Entry Views
 
 ![](https://user-images.githubusercontent.com/14840166/31866824-4af39a56-b753-11e7-9fab-3d0023c900d1.png)
 
