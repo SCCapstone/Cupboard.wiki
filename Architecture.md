@@ -62,10 +62,10 @@ Here is an example schema for our application. Any key that is followed by "_ID"
 ```
 
 The most common queries that will need to be made are:
-* To the "Users" node to for logging in.
-* To the "Foods" node to read/write a user's stored foods.
-* To the "Lists" node to read/write a user's shopping lists.
-* To the "Recipes" node to read/write a user's shopping lists.
+* To the "Users" node to for logging in: `database.ref('users')`
+* To the "Foods" node to read/write a user's stored foods:  `database.ref('foods/user_ID')`
+* To the "Lists" node to read/write a user's shopping lists: `database.ref('lists/user_ID')`
+* To the "Recipes" node to read/write a user's shopping lists: `database.ref('recipes/user_ID')`
 
 # View Model
 ## Login Views
