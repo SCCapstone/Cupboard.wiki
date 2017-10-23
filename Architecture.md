@@ -115,8 +115,20 @@ The most common queries that will need to be made are:
 
 ## Shopping List Views
 
-![](https://user-images.githubusercontent.com/31484667/31868129-953fcbce-b768-11e7-92d3-fc928311b005.png)
+![shoppinglists](https://user-images.githubusercontent.com/31484667/31868129-953fcbce-b768-11e7-92d3-fc928311b005.png)
 
 **MyListsView**: View for user to create and delete shopping lists. Displays a list with user-created titles for each shopping list and includes "add new list" button to create a new list and swipe to delete functionality for removing lists which are no longer needed.
 
 **ListView**: Shown when user taps on an item in the list.  Includes "add new item" button to add a new food item.  Here the user can create multiple lists/nested lists for the food items they need using text input. Button for deleting list which includes alert to confirm action. Each element in the list contains a checkbox which can be checked or unchecked to represent items that are needed an unneeded. 
+
+## Recipes Views
+
+![recipespage](https://user-images.githubusercontent.com/31484667/31868344-6338b8e0-b76b-11e7-96cc-66f4398488ff.png)
+
+**SearchRecipeView**: Displays results of text search which includes a list of recipes. Functionality to expand recipe when tapped, displaying ingredients, rating, and additional recipe information. Button to quick add recipe to recipes list.
+
+**RecipeListView**: Displays list of all recipes, both saved and user created. Search functionality to find recipes pulled from database, button to return to Menu screen, swipe to delete list element functionality, and "add custom recipe" button to add new recipe.  
+
+**UserRecipeView**: Shown when "add custom recipe" button is pressed or when user-created recipe is selected. Text input functionality to create a new recipe or edit existing user recipe. Button to return to Recipes screen which also saves recipe, adding it to recipes list.
+
+**RecipeView**: Shown when favorited recipe is selected. Displays recipe page pulled from database with ingredients, rating, and additional recipe information. Includes button to return to Recipes screen and functionality to edit recipe on long press. 
