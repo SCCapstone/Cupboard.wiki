@@ -1,4 +1,5 @@
-# UML Diagram
+# UML Class Diagram
+![UML Diagram](https://user-images.githubusercontent.com/6385983/31868108-3113c0a6-b768-11e7-9344-7f18cbe72f0e.jpg)
 # Database Schema
 
 The database that we chose is [Firebase](https://firebase.google.com/) by Google. Firebase uses NoSQL which focuses primarily on producing queries fast, rather than having the data be relational. 
