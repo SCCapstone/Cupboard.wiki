@@ -4,9 +4,8 @@ Did not attend:
 
 Architecture looks good.
 
-Add "runs on phone" issue.
 
-Proof Of Concept Milestone issues are approved.
+Proof Of Concept Milestone issues are approved, but also add "runs on phone" issue.
 
 ### Oct 17, 2017
 
