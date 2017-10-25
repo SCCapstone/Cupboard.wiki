@@ -1,3 +1,13 @@
+### Oct 25, 2017
+Did not attend:
+- Zakery Slater [@ZakSlater](http://github.com/ZakSlater)
+
+Architecture looks good.
+
+Add "runs on phone" issue.
+
+Proof Of Concept Milestone issues are approved.
+
 ### Oct 17, 2017
 
 Proof of Concept Issues:
