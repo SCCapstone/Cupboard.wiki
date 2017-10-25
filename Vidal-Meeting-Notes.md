@@ -5,7 +5,7 @@ Did not attend:
 Architecture looks good.
 
 
-Proof Of Concept Milestone issues are approved, but also add "runs on phone" issue.
+Proof Of Concept Milestone issues are approved, but also add "runs on phone" issue. The demo will be on a phone.
 
 ### Oct 17, 2017
 
