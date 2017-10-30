@@ -1,3 +1,7 @@
+### Week of October 23rd:
+* Put everyone on the same emulator and development environment.
+* Learned how to fix merge conflicts.
+
 ### Week of October 16th:
 * Did the UML class diagram with brad.
 * Did the schema with brad.
