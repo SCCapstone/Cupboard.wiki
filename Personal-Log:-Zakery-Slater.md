@@ -1,3 +1,7 @@
+**October 29th, 2017**
+
+Completed Source Control milestone. Created branch and merged with shared branch. Made and commited changes to shared repo.
+
 **October 22nd, 2017**
 
 Worked on improving note/list class. Watched Architecture videos, discussed our plan for app architecture in group meeting, and completed architecture milestone.
