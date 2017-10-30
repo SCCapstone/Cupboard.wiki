@@ -1,3 +1,7 @@
+### October 30th 2017
+
+Met with team to set up our environments and ensure each of us could fulfill all of the requirements of the github milestone. We'll be using Webstorm as an IDE and Android Studio for the emulator. Planning on meeting tomorrow to discuss how we will start programming the app, now that all of the preparation milestones have been completed.
+
 ### October 15th 2017
 
 Discussed Requirements milestone with instructor, group split requirements. Worked on Research milestone, [here](https://github.com/SCCapstone/m3-WillWells) is personal repo with the app, a kind of to-do list.
