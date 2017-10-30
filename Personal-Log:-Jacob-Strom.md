@@ -1,3 +1,7 @@
+October 29:
+
+Created jmstrom branch and merged it with master.
+
 October 22:
 
 Finished React-Native Tic-Tac-Toe.
