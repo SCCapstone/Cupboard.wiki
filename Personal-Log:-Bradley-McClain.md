@@ -1,3 +1,12 @@
+Week of October 30th:
+
+
+Week of October 23rd:
+Made GitHub branch, committed, and merged to master.
+
+Week of October 16th:
+Wrote UML diagram using online tool.
+
 Week of October 9th:
 Finished my app on repl.it and added it to my private Github.
 
