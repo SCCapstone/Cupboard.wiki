@@ -1,3 +1,6 @@
+Week of November 6th:
+
+
 Week of October 30th:
 
 
