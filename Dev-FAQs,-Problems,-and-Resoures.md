@@ -1,6 +1,7 @@
 # Gradle and APK: 
 
-* [Generating a signed APK](https://facebook.github.io/react-native/docs/signed-apk-android.html)
+* [Generating Signed APK](https://facebook.github.io/react-native/docs/signed-apk-android.html)
+* [Generating Unsigned APK](https://stackoverflow.com/questions/35283959/build-and-install-unsigned-apk-on-device-without-the-development-server)
 
 ### Adding new react-native-firebase modules:
 Make sure you run `./gradlew.bat clean` in your android folder before attempting to build.
