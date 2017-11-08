@@ -1,0 +1,14 @@
+## Place all problems and their solutions here.
+
+### Gradle wont build signed apk.
+Append this in your `android/app/build.gradle`
+```gradle
+buildTypes {
+    release {
+        signingConfig signingConfigs.release
+    }
+}
+```
+
+### Failed to capture snapshot of input files for task 'bundleReleaseJsAndAssets' during up-to-date check.
+DON'T MIX TERMINALS. Powershell can not, and will not, understand what a symbolic link is (that has been created by bash terminal). In order to fix this you will have to delete node_modules folder and run `npm install` from within Powershell (unless you can get the JAVA_HOME env variable working on the bash terminal). STICK TO ONE TERMINAL.
