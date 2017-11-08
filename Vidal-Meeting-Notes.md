@@ -1,9 +1,15 @@
+### Nov 8, 2017
+Did not attend:
+- Bradley McClain [@BradleyMcClain](http://github.com/BradleyMcClain)
+- Zakery Slater [@ZakSlater](http://github.com/ZakSlater)
+
+Demo: User can sign in and create a new account.
+
 ### Oct 25, 2017
 Did not attend:
 - Zakery Slater [@ZakSlater](http://github.com/ZakSlater)
 
 Architecture looks good.
-
 
 Proof Of Concept Milestone issues are approved, but also add "runs on phone" issue. The demo will be on a phone.
 
