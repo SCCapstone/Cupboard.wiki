@@ -1,6 +1,9 @@
-## Place all problems and their solutions here.
+# Gradle and APK: 
 
-### Gradle wont build signed apk.
+* [Generating a signed APK](https://facebook.github.io/react-native/docs/signed-apk-android.html)
+
+
+### Gradle wont build signed APK:
 Append this in your `android/app/build.gradle`
 ```gradle
 buildTypes {
@@ -10,5 +13,6 @@ buildTypes {
 }
 ```
 
-### Failed to capture snapshot of input files for task 'bundleReleaseJsAndAssets' during up-to-date check.
-DON'T MIX TERMINALS. Powershell can not, and will not, understand what a symbolic link is (that has been created by bash terminal). In order to fix this you will have to delete node_modules folder and run `npm install` from within Powershell (unless you can get the JAVA_HOME env variable working on the bash terminal). STICK TO ONE TERMINAL.
+### Failed to capture snapshot of input files for task 'bundleReleaseJsAndAssets' during up-to-date check:
+**DON'T MIX TERMINALS.** Powershell can not, and will not, understand what a symbolic link is (that has been created by bash terminal). In order to fix this you will have to delete `node_modules` folder and run `npm install` from within Powershell (unless you can get the `JAVA_HOME` env variable working on the bash terminal). **STICK TO ONE TERMINAL.**
+
