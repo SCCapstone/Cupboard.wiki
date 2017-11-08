@@ -3,7 +3,7 @@ Did not attend:
 - Bradley McClain [@BradleyMcClain](http://github.com/BradleyMcClain)
 - Zakery Slater [@ZakSlater](http://github.com/ZakSlater)
 
-Demo: User can sign in and create a new account.
+Demo: User can sign in and create a new account. Good progress. Keep it up! 👍 
 
 ### Oct 25, 2017
 Did not attend:
