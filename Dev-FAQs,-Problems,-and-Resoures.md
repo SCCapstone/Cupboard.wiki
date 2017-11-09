@@ -5,7 +5,7 @@
 git fetch <remote> <rbranch>:<lbranch> 
 git checkout <lbranch>
 ```
-where `<rbranch>` is the remote branch or source ref and `<lbranch>` is the as yet non-existent local branch.
+`<rbranch>` is the remote branch or source ref and `<lbranch>` is the as yet non-existent local branch.
 
 # Gradle and APK: 
 
