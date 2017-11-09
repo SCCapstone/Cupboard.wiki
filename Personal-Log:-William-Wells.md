@@ -1,3 +1,7 @@
+### November 9th 2017
+
+Met with team to connect demo to firebase, made a simple login screen. Plan to implement main menu screen then we will split off from their to different parts of the app.
+
 ### October 30th 2017
 
 Met with team to set up our environments and ensure each of us could fulfill all of the requirements of the github milestone. We'll be using Webstorm as an IDE and Android Studio for the emulator. Planning on meeting tomorrow to discuss how we will start programming the app, now that all of the preparation milestones have been completed.
