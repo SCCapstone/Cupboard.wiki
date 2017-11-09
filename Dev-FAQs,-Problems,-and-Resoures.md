@@ -1,6 +1,6 @@
 # Github Related:
 
-### Downloading your online branch to local:
+### Downloading your remote branch to local:
 ``` shell
 git fetch <remote> <rbranch>:<lbranch> 
 git checkout <lbranch>
