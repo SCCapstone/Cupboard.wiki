@@ -1,3 +1,12 @@
+# Github Related:
+
+### Downloading your online branch to local:
+``` shell
+git fetch <remote> <rbranch>:<lbranch> 
+git checkout <lbranch>
+```
+where `<rbranch>` is the remote branch or source ref and `<lbranch>` is the as yet non-existent local branch.
+
 # Gradle and APK: 
 
 * [Generating Signed APK](https://facebook.github.io/react-native/docs/signed-apk-android.html)
