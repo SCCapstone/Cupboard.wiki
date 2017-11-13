@@ -1,3 +1,7 @@
+November 12:
+
+Initialized Google Firebase. Helped with login screen.
+
 November 5:
 
 October 29:
