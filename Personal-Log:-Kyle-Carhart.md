@@ -1,3 +1,10 @@
+### Week of November 6th:
+* Researched some options for material design modules.
+* Researched navigation modules.
+
+### Week of October 30th:
+* Developed a prototype for logging in and out with firebase API.
+
 ### Week of October 23rd:
 * Put everyone on the same emulator and development environment.
 * Learned how to fix merge conflicts.
