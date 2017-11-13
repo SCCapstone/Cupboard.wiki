@@ -1,8 +1,11 @@
-Week of November 6th:
+Week of November 13th:
 
+
+Week of November 6th:
+I did nothing this week, I was ill and needed a few doctor visits (missed the meeting with Dr. Vidal too). Hopefully I can be back to being productive for the team next week.
 
 Week of October 30th:
-
+The team decided we all wanted to have the same emulating method (I was using expo, others were using an android emulator), so I decided to download android studio and get an emulator working (not as easy as it sounds, there were many problems). The android studio emulator did not support my AMD CPU, but supported a physical device, which ran very similarly. I had to enable developer options on my phone and do a few environment variables on my computer.
 
 Week of October 23rd:
 Made GitHub branch, committed, and merged to master.
