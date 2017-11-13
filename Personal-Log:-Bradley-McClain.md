@@ -1,4 +1,4 @@
-###**Week of November 13th:**
+### **Week of November 13th:**
 
 ***
 ### **Week of November 6th:**
