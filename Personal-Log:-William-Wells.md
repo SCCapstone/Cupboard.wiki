@@ -1,3 +1,7 @@
+### November 14th 2017
+
+Met with team to implement react-navigation and material-kit into app.
+
 ### November 9th 2017
 
 Met with team to connect demo to firebase, made a simple login screen. Plan to implement main menu screen then we will split off from their to different parts of the app.
