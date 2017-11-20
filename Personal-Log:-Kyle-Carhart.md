@@ -1,4 +1,4 @@
-### Week of November 6th:
+### Week of November 13th:
 * Implemented 'react-native-elements'
 
 ### Week of November 6th:
