@@ -1,4 +1,7 @@
 ### Week of November 6th:
+* Implemented 'react-native-elements'
+
+### Week of November 6th:
 * Researched some options for material design modules.
 * Researched navigation modules.
 
