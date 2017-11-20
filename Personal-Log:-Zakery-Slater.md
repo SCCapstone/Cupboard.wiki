@@ -1,10 +1,10 @@
 **November 19th, 2017**
 
-
+Met with group and began working with React-navigation and material-kit in app.
 
 **November 12th, 2017**
 
-Worked on implementing Firebase into App. Worked on creating Login page. 
+Worked on implementing Firebase into App with group. Helped group create rough Login page. 
 
 **October 29th, 2017**
 
