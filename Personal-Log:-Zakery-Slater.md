@@ -1,3 +1,11 @@
+**November 19th, 2017**
+
+
+
+**November 12th, 2017**
+
+Worked on implementing Firebase into App. Worked on creating Login page. 
+
 **October 29th, 2017**
 
 Completed Source Control milestone. Created branch and merged with shared branch. Made and commited changes to shared repo.
