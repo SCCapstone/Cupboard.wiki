@@ -1,3 +1,9 @@
+### Week of November 20th:
+* Added Main Menu Buttons
+* Added Cupboard, Recipes, and Shopping Lists placeholder pages
+* Made some QOL changes to the sign in page
+* Relocated all Stylesheet code to a single file (Styles.js)
+
 ### Week of November 13th:
 * Implemented 'react-native-elements'
 
