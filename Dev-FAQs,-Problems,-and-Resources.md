@@ -1,3 +1,15 @@
+# Code Style:
+
+We will use an indentation of 2 spaces. You must change your editor settings to adhere to this.
+
+**Webstorm**:
+```
+File > Settings > Editor > Code Style > Javascript
+Tab Size: 2
+Indent: 2
+Continuation Indent: 2
+```
+
 # Github Related:
 
 ### Downloading your remote branch to local:
