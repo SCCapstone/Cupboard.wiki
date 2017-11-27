@@ -1,5 +1,8 @@
+### **Week of November 27th:**
+I have researched what should be used for our collapsible list for the "myCupboard" menu. I decided on an "accordion" package, but I still am not satisfied with this because it's documentation is not good and it seems to be lacking many features. I also wrote a lot of skeleton code for the data to come.
+***
 ### **Week of November 13th:**
-
+This week I committed a few packages for use in UI.
 ***
 ### **Week of November 6th:**
 I did nothing this week, I was ill and needed a few doctor visits (missed the meeting with Dr. Vidal too). Hopefully I can be back to being productive for the team next week.
