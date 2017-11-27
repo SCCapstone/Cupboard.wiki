@@ -1,3 +1,7 @@
+### November 27th 2017
+
+Implemented logout from main menu feature.
+
 ### November 14th 2017
 
 Met with team to implement react-navigation and material-kit into app.
