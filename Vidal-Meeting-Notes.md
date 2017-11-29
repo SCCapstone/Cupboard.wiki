@@ -1,3 +1,12 @@
+### Nov 29, 2017
+
+Demo: User can login (uses firebase), add items, delete items.
+
+Nothing else gets saved to firebase.
+
+Good progress!
+
+
 ### Nov 8, 2017
 Did not attend:
 - Bradley McClain [@BradleyMcClain](http://github.com/BradleyMcClain)
