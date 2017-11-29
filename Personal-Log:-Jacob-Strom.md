@@ -1,3 +1,9 @@
+November 26:
+
+Researched how to take food items from manual entry screen and add them to cupboard.
+
+November 19:
+
 November 12:
 
 Initialized Google Firebase. Helped with login screen.
