@@ -1,3 +1,7 @@
+### November 30th 2017
+
+Met with team on the 28th and implemented a few features, including navigating from cupboard to manual entry functionality and an early UI for manual entry. Rest of team worked on List and Cupboard features. We discussed what we need for the demo on the 8th with the team and then with the professor.
+
 ### November 27th 2017
 
 Implemented logout from main menu feature.
