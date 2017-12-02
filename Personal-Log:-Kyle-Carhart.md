@@ -1,4 +1,4 @@
-Week of November 27th:
+### Week of November 27th:
 
 * Created shopping lists page.
 * Added firebase functionality to shopping lists page.
