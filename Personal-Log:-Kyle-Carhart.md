@@ -1,3 +1,10 @@
+Week of November 27th:
+
+* Created shopping lists page.
+* Added firebase functionality to shopping lists page.
+* User can create lists.
+* User can create list elements and check them off.
+
 ### Week of November 20th:
 * Added Main Menu Buttons
 * Added Cupboard, Recipes, and Shopping Lists placeholder pages
