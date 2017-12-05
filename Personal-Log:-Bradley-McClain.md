@@ -1,5 +1,5 @@
 ### **Week of December 4th:**
-This week I implemented most of the "cupboard" screen, including scrolling, editing data, deleting data, and setting up the style of the accordion. 
+This week I implemented most of the "cupboard" screen, including scrolling, editing data, deleting data, and setting up the style of the accordion. Had a major issue with re-rendering after deletion of accordion item, but Kyle helped and found a solution.
 ***
 ### **Week of November 27th:**
 I have researched what should be used for our collapsible list for the "myCupboard" menu. I decided on an "accordion" package, but I still am not satisfied with this because it's documentation is not good and it seems to be lacking many features. I also wrote a lot of skeleton code for the data to come.
