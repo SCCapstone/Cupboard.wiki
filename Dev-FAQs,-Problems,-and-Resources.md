@@ -39,3 +39,8 @@ buildTypes {
 
 ### Failed to capture snapshot of input files for task 'bundleReleaseJsAndAssets' during up-to-date check:
 **DON'T MIX TERMINALS.** Powershell can not, and will not, understand what a symbolic link is (that has been created by bash terminal). In order to fix this you will have to delete `node_modules` folder and run `npm install` from within Powershell (unless you can get the `JAVA_HOME` env variable working on the bash terminal). **STICK TO ONE TERMINAL.**
+
+# React & React-native
+
+* [Built in component methods](http://buildwithreact.com/article/component-lifecycle)
+* [Passing data backwards in react-navigation](https://github.com/react-community/react-navigation/issues/1617#issuecomment-323831271)
