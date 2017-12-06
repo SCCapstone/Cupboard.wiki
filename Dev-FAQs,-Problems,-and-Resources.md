@@ -44,3 +44,4 @@ buildTypes {
 
 * [Built in component methods](http://buildwithreact.com/article/component-lifecycle)
 * [Passing data backwards in react-navigation](https://github.com/react-community/react-navigation/issues/1617#issuecomment-323831271)
+* [Hiding the keyboard](https://stackoverflow.com/questions/29685421/react-native-hide-keyboard)
