@@ -1,3 +1,11 @@
+**December 6th, 2017**
+
+Worked on styles of login and home screens.
+
+**November 30th, 2017**
+
+Helped with lists, discussed and decided on final steps for project presentation with group. 
+
 **November 19th, 2017**
 
 Met with group and began working with React-navigation and material-kit in app.
