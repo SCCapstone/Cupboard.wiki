@@ -1,3 +1,11 @@
+December 10:
+
+Finished the style for the app. Presented Proof of Concept
+
+December 2:
+
+Began to add a style to the app.
+
 November 26:
 
 Researched how to take food items from manual entry screen and add them to cupboard.
