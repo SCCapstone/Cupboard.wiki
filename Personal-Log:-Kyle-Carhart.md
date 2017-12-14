@@ -1,5 +1,8 @@
-### Week of November 27th:
+### Week of December 4th:
+* Presented our proof of concept demo.
+* Planning steps for potential application overhaul.
 
+### Week of November 27th:
 * Created shopping lists page.
 * Added firebase functionality to shopping lists page.
 * User can create lists.
