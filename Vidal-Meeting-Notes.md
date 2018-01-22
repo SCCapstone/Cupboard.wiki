@@ -1,3 +1,17 @@
+### Jan 22, 2018
+Did not attend:
+- Jacob Strom [@Jmstrom](http://github.com/Jmstrom)
+- Zakery Slater [@ZakSlater](http://github.com/ZakSlater)
+
+Changed to Android native. Will be checking in new code.
+
+Read [testing docs](https://developer.android.com/studio/test/index.html)
+
+For next meeting:
+- check in (commit) new code ASAP
+- have testing milestone done
+- add Beta Issues
+
 ### Nov 29, 2017
 
 Demo: User can login (uses firebase), add items, delete items.
