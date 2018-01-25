@@ -1,3 +1,8 @@
+### Week of January 15th:
+* Started development of the app in android.
+* Restarted repository and backed up react native version.
+* Assigned simple issues.
+
 ### Week of December 4th:
 * Presented our proof of concept demo.
 * Planning steps for potential application overhaul.
