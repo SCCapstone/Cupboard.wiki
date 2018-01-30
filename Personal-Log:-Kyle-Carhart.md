@@ -1,3 +1,8 @@
+### Week of January 22nd:
+* Continued development in android.
+* Assigned tasks due in couple weeks.
+* After next week we should be back to where we were to start work on recipes.
+
 ### Week of January 15th:
 * Started development of the app in android.
 * Restarted repository and backed up react native version.
