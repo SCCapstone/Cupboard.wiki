@@ -1,3 +1,7 @@
+### January 30th 2018
+
+We have the android version on github now and are working to catch up and put back in all the features the React Native app had. Working on the testing milestone as well.
+
 ### January 22nd 2018
 
 We've decided to move from React Native to Android Native, and have already taken steps toward conversion of the app. Met with instructor.
