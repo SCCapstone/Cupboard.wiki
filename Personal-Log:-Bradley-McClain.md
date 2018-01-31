@@ -1,3 +1,29 @@
+### **Week of February 5th:**
+***
+### **Week of January 29th:**
+
+***
+### **Week of January 22nd:**
+Rewrote Cupboard and manual entry screens with basic implementation in Android environment, which was way easier than using react native. 
+***
+### **Week of January 15th:**
+Installed android studio and learned Android development by doing tutorials and watching videos online.
+***
+### **Week of January 8th:**
+Winter break
+***
+### **Week of January 1st:**
+Winter break
+***
+### **Week of December 25th:**
+Winter break
+***
+### **Week of December 18th:**
+Winter break
+***
+### **Week of December 11th:**
+Winter break
+***
 ### **Week of December 4th:**
 This week I implemented most of the "cupboard" screen, including scrolling, editing data, deleting data, and setting up the style of the accordion. Had a major issue with re-rendering after deletion of accordion item, but Kyle helped and found a solution.
 ***
