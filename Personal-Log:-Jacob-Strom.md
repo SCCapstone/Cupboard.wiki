@@ -1,6 +1,14 @@
+January 28:
+
+Continued learning about android app development.
+
+January 21:
+
+Worked on learning android app development.
+
 December 10:
 
-Finished the style for the app. Presented Proof of Concept
+Finished the style for the app. Presented Proof of Concept.
 
 December 2:
 
