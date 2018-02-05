@@ -1,3 +1,11 @@
+### Feb 5, 2018
+Add Beta Milestone. [#67](../issues/67) 
+
+Q: Will recipes be in there?
+
+For next meeting:
+- demo
+
 ### Jan 22, 2018
 Did not attend:
 - Jacob Strom [@Jmstrom](http://github.com/Jmstrom)
