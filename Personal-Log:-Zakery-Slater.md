@@ -1,3 +1,11 @@
+**February 4th**
+
+Discussed Dashboard implementation with group, including what elements should be included and navigation.
+
+**January 22nd, 2018**
+
+Began creating the Dashboard using a tiled layout.
+
 **December 6th, 2017**
 
 Worked on styles of login and home screens.
