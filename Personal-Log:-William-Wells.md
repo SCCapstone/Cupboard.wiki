@@ -1,3 +1,7 @@
+### February 6th 2018
+
+Finished getting Firebase back into My Cupboard, only a few features until we are caught up. Also did the unit tests for the milestone last week.
+
 ### January 30th 2018
 
 We have the android version on github now and are working to catch up and put back in all the features the React Native app had. Working on the testing milestone as well.
