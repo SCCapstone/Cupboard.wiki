@@ -1,3 +1,15 @@
+### Feb 8, 2018
+
+Beta Features approved:
+
+- [#71 Recipes](../issues/71)
+- [#69 Reorganize Code](../issues/69)
+- [#62 Firebase offline persistence](../issues/62)
+- [#61 FoodItem Refactor](../issues/61)
+- [#60 Shopping Lists - February 3rd](../issues/60)
+- [#59 Cupboard and Manual Entry - February 7th](../issues/59)
+- [#58 Home Screen - Due February 10th](../issues/58)
+
 ### Feb 5, 2018
 Add Beta Milestone. [#67](../issues/67) 
 
