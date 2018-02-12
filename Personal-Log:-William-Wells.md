@@ -1,3 +1,7 @@
+### February 11th 2018
+
+Had group meeting, where we discussed when we need to have main screens done by to move on to the recipes screen.
+
 ### February 6th 2018
 
 Finished getting Firebase back into My Cupboard, only a few features until we are caught up. Also did the unit tests for the milestone last week.
