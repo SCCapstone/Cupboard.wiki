@@ -1,3 +1,7 @@
+**February 11th**
+
+Continued working on Dashboard, added limited navigation and worked with group to begin implementing firebase components to Dashboard.
+
 **February 4th**
 
 Discussed Dashboard implementation with group, including what elements should be included and navigation.
