@@ -1,7 +1,8 @@
 ### **Week of February 5th:**
+Discussed with the group goals for next week and methods for achieving each beta goal. We decided each subgroup should be done with their own screens by next week and we should all come together to work on recipes.
 ***
 ### **Week of January 29th:**
-
+Worked with Will on implementing firebase reading in and writing to the cupboard database. Got it working.
 ***
 ### **Week of January 22nd:**
 Rewrote Cupboard and manual entry screens with basic implementation in Android environment, which was way easier than using react native. 
