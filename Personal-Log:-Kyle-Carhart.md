@@ -1,3 +1,10 @@
+### Week of February 5th:
+* Refactor folder structure
+* Work on lists
+
+### Week of January 29th:
+* Work on lists
+
 ### Week of January 22nd:
 * Continued development in android.
 * Assigned tasks due in couple weeks.
