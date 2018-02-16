@@ -1,3 +1,11 @@
+February 11:
+
+Continued work on Dashboard
+
+February 4:
+
+Began work on Dashboard
+
 January 28:
 
 Continued learning about android app development.
