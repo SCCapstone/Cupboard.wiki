@@ -1,3 +1,9 @@
+### **Week of February 19th:**
+
+***
+### **Week of February 12th:**
+This week I finished most of the things for the cupboard screen, including a numerical picker for quantity and reading to and from firebase
+***
 ### **Week of February 5th:**
 Discussed with the group goals for next week and methods for achieving each beta goal. We decided each subgroup should be done with their own screens by next week and we should all come together to work on recipes.
 ***
