@@ -1,3 +1,14 @@
+### Feb 19, 2018
+Did not attend:
+- Zakery Slater [@ZakSlater](http://github.com/ZakSlater)
+
+Demo:
+- user login
+- view list of items, add numbers
+- add items to shoppping list
+
+Good progress. Still much work remains to be done.
+
 ### Feb 8, 2018
 
 Beta Features approved:
