@@ -9,6 +9,9 @@ Demo:
 
 Good progress. Still much work remains to be done.
 
+Next meeting:
+- demo
+
 ### Feb 8, 2018
 
 Beta Features approved:
