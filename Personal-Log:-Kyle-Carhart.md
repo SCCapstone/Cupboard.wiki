@@ -1,4 +1,4 @@
-### Week of February 5th:
+### Week of February 12th:
 * Reworked github branches
 * Implemented FirebaseUI module
 
