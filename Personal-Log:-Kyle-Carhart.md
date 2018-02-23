@@ -1,4 +1,8 @@
 ### Week of February 5th:
+* Reworked github branches
+* Implemented FirebaseUI module
+
+### Week of February 5th:
 * Refactor folder structure
 * Work on lists
 
