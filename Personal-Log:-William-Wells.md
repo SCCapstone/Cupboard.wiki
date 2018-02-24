@@ -1,3 +1,7 @@
+### February 24th 2018
+
+Currently working to improve the My Cupboard screen to provide users with more data and clear the screen of bugs.
+
 ### February 11th 2018
 
 Had group meeting, where we discussed when we need to have main screens done by to move on to the recipes screen.
