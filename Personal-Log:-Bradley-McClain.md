@@ -1,5 +1,11 @@
+### **Week of March 4th:**
+In progress. Beautifying app for beta release and fixing bugs. Adding try/catch to ensure less crashes.
+***
+### **Week of February 26th:**
+Nothing this week. :(
+***
 ### **Week of February 19th:**
-
+Looked into methods for adding a new numerical picker button. It has a focusing issue currently and is buggy/ugly.
 ***
 ### **Week of February 12th:**
 This week I finished most of the things for the cupboard screen, including a numerical picker for quantity and reading to and from firebase
