@@ -1,3 +1,16 @@
+### Mar 5, 2018
+
+Demo:
+- Looks like beta features implemented
+
+[Amazon UPC lookup](https://docs.aws.amazon.com/AWSECommerceService/latest/DG/EX_LookupbyUPC.html)
+
+TODO:
+Add RC1 Issues. Figure out what the final feature set will be
+- UPC
+- recipes
+- cleanup UI
+
 ### Feb 19, 2018
 Did not attend:
 - Zakery Slater [@ZakSlater](http://github.com/ZakSlater)
