@@ -1,7 +1,7 @@
 ### Mar 5, 2018
 
 Demo:
-- Looks like beta features implemented
+- Looks like beta features implemented. Good progress.
 
 [Amazon UPC lookup](https://docs.aws.amazon.com/AWSECommerceService/latest/DG/EX_LookupbyUPC.html)
 
