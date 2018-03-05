@@ -1,18 +1,22 @@
+March 4:
+
+Finished base of Dashboard. Cleaned up bugs related to dashboard.
+
 February 25:
  
-Continued work on Dashboard
+Continued work on Dashboard.
 
 February 18:
 
-Continued work on Dashboard
+Continued work on Dashboard.
 
 February 11:
 
-Continued work on Dashboard
+Continued work on Dashboard.
 
 February 4:
 
-Began work on Dashboard
+Began work on Dashboard.
 
 January 28:
 
