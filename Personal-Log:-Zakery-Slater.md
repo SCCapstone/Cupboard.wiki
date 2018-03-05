@@ -1,8 +1,18 @@
-**February 11th**
+**March 4th, 2018**
+
+**February 25th, 2018**
+
+Did not make any progress on Cupboard app
+
+**February 18th, 2018**
+
+Tested dashboard elements.
+
+**February 11th, 2018**
 
 Continued working on Dashboard, added limited navigation and worked with group to begin implementing firebase components to Dashboard.
 
-**February 4th**
+**February 4th, 2018**
 
 Discussed Dashboard implementation with group, including what elements should be included and navigation.
 
