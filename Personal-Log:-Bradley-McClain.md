@@ -1,3 +1,8 @@
+### **Week of March 18th:**
+***
+### **Week of March 11th:**
+Spring break, no work done.
+***
 ### **Week of March 4th:**
 In progress. Beautifying app for beta release and fixing bugs. Adding try/catch to ensure less crashes.
 ***
