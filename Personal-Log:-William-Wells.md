@@ -1,3 +1,7 @@
+### March 23rd 2018
+
+Added working icon for app. Going to focus on making My Cupboard look more professional.
+
 ### March 15th 2018
 
 Still working primarily on My Cupboard screen.
