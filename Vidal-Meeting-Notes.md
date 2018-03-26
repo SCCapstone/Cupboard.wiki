@@ -1,3 +1,13 @@
+### Mar 26, 2018
+Did not attend
+- Zakery Slater [@ZakSlater](http://github.com/ZakSlater)
+
+Using [UPC API](https://api.upcitemdb.com) to get product nutrition facts.
+
+Working on replicating firebase database in phone. 
+
+Add RC1 issues [#84](../issues/84) 
+
 ### Mar 5, 2018
 
 Demo:
@@ -45,7 +55,7 @@ Q: Will recipes be in there?
 For next meeting:
 - demo
 
-### Jan 22, 2018
+### Jan 22, 2018 
 Did not attend:
 - Jacob Strom [@Jmstrom](http://github.com/Jmstrom)
 - Zakery Slater [@ZakSlater](http://github.com/ZakSlater)
