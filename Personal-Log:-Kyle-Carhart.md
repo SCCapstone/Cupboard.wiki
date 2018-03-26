@@ -1,3 +1,7 @@
+### Week of March 19th:
+* Debugging list entry because why wouldn't it work correctly anyways?
+### Week of March 12th:
+* Getting local database working with reactive programming
 ### Week of March 5th:
 * Working on local-db branch
 
