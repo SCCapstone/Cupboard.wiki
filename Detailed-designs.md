@@ -2,7 +2,7 @@
 
 ### Our Color Palette: 
 
-<a href="https://coolors.co/99621e-d38b5d-413133-f3ffb6-739e82"><img src="https://user-images.githubusercontent.com/6385983/31063122-492c2388-a6fe-11e7-998c-f2763cb3cf6a.png" width="400"></a>
+<a href="https://coolors.co/1d7874-679289-f4c095-2e3138-ee2e31"><img src="https://user-images.githubusercontent.com/14840166/38177557-ed05166a-35d1-11e8-97a7-d5ad65188e22.png" width="400"></a>
 
 ## Login Screen:
 The login screen allows users to sign in or create a new account to keep track of their foods and recipes across multiple devices. Users can't use this app if they do not create an account (maybe in the future they may use a demo or "offline" version of the app).
