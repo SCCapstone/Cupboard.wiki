@@ -1,3 +1,13 @@
+### Apr 2, 2018
+
+RC1 issues approved:
+
+- [#85 Barcode Scanner](../issues/85)
+- [#62 Firebase offline persistence](../issues/62)
+- [#60 Shopping Lists - February 3rd](../issues/60)
+- [#57 Roadmap](../issues/57)
+
+
 ### Mar 26, 2018
 Did not attend
 - Zakery Slater [@ZakSlater](http://github.com/ZakSlater)
