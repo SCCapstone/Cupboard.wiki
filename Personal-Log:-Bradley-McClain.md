@@ -1,3 +1,6 @@
+### **Week of April 1st:**
+
+***
 ### **Week of March 25th:**
 Fully implemented barcode scanner, now reads in names of objects through built in app. Need to look into crashing problems.
 ***
