@@ -1,4 +1,8 @@
+### **Week of March 25th:**
+Fully implemented barcode scanner, now reads in names of objects through built in app. Need to look into crashing problems.
+***
 ### **Week of March 18th:**
+Started to implement barcode scanner. Looked into APIs and what information can come from them.
 ***
 ### **Week of March 11th:**
 Spring break, no work done.
