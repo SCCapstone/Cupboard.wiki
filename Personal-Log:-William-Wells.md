@@ -1,3 +1,7 @@
+### April 4th 2018
+
+Implemented color scheme on My Cupboard screen, going to adjust as needed. Added RC1 issues. Fixed confusing display of quantity in My Cupboard.
+
 ### March 23rd 2018
 
 Added working icon for app. Going to focus on making My Cupboard look more professional.
