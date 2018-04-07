@@ -1,3 +1,6 @@
+### Week of April 2nd:
+* Trying to fully implement local-db
+### Week of March 26th:
 ### Week of March 19th:
 * Debugging list entry because why wouldn't it work correctly anyways?
 ### Week of March 12th:
