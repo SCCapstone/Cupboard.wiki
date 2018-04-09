@@ -1,3 +1,23 @@
+April 8:
+
+Continued research.
+
+April 1:
+
+Continued research.
+
+March 25:
+
+Began researching accordion for home screen.
+
+March 18:
+
+Made no progress (spring break).
+
+March 11:
+
+Made no progress (Midterm week).
+
 March 4:
 
 Finished base of Dashboard. Cleaned up bugs related to dashboard.
