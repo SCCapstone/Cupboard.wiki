@@ -1,3 +1,18 @@
+### Apr 9, 2018
+Did not attend:
+- Bradley McClain [@BradleyMcClain](http://github.com/BradleyMcClain)
+- Kyle Carhart [@KMCGamer](http://github.com/KMCGamer)
+- Zakery Slater [@ZakSlater](http://github.com/ZakSlater)
+
+Progress:
+- search bar
+- new color design (Add a new RC1 issue as this is not listed)
+- working on local database [#62](../issues/62)
+- working on dashboard (Add RC1 issue)
+
+For next meeting:
+- demo
+
 ### Apr 2, 2018
 
 RC1 issues approved:
