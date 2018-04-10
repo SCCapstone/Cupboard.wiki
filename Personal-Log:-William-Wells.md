@@ -1,3 +1,7 @@
+### April 10th 2018
+
+Added a search bar in My Cupboard. Planning on adding more UI improvements and drawing up an extensive test plan to ensure RC1 is released with few bugs.
+
 ### April 4th 2018
 
 Implemented color scheme on My Cupboard screen, going to adjust as needed. Added RC1 issues. Fixed confusing display of quantity in My Cupboard.
