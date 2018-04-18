@@ -1,3 +1,7 @@
+### April 18th 2018
+
+Tackled some small bugs that were issues reported after RC1 release. Going to try to get to the more time consuming ones throughout the week. Going to begin QA testing for the group we were assigned.
+
 ### April 10th 2018
 
 Added a search bar in My Cupboard. Planning on adding more UI improvements and drawing up an extensive test plan to ensure RC1 is released with few bugs.
