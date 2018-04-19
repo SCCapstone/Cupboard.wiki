@@ -1,3 +1,7 @@
+April 15:
+
+Finished Home Screen
+
 April 8:
 
 Continued research.
