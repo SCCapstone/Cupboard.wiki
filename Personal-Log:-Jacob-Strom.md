@@ -1,3 +1,7 @@
+April 22:
+
+Tested and opened issues for SC Dot app
+
 April 15:
 
 Finished Home Screen
