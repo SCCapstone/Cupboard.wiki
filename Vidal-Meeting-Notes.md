@@ -1,3 +1,10 @@
+### Apr 23, 2018
+Did not attend:
+- Zakery Slater [@ZakSlater](http://github.com/ZakSlater)
+
+Demo: looks good
+
+
 ### Apr 9, 2018
 Did not attend:
 - Bradley McClain [@BradleyMcClain](http://github.com/BradleyMcClain)
