@@ -1,5 +1,14 @@
-### **Week of April 1st:**
+### **Week of April 22nd:**
 
+***
+### **Week of April 15th:**
+Created github pages site with screenshots and embedded video.
+***
+### **Week of April 8th:**
+Added more barcode scanner info including a description
+***
+### **Week of April 1st:**
+Fixed crash issues with barcode scanner
 ***
 ### **Week of March 25th:**
 Fully implemented barcode scanner, now reads in names of objects through built in app. Need to look into crashing problems.
