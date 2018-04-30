@@ -1,3 +1,7 @@
+### Week of April 23rd:
+* finally merged with master, we made it
+### Week of April 16th:
+* local-db
 ### Week of April 9th:
 * Still working on local-db branch. Ahead like 50 commits lol
 ### Week of April 2nd:
