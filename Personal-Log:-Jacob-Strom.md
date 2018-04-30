@@ -1,3 +1,8 @@
+April 29:
+
+Added clickables to dashboard. Clicking an expiring food takes you to the edit food menu. Clicking a shopping list takes you to the shopping list.
+Prepared for presentation.
+
 April 22:
 
 Tested and opened issues for SC Dot app
