@@ -1,3 +1,7 @@
+### April 30th 2018
+
+Final bug fixing, extensive bug testing, added units, demoed project.
+
 ### April 18th 2018
 
 Tackled some small bugs that were issues reported after RC1 release. Going to try to get to the more time consuming ones throughout the week. Going to begin QA testing for the group we were assigned.
